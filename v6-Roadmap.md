@@ -11,7 +11,7 @@
     * [ ] express integration
 * [ ] static page generation
 * [ ] logo
-* [ ] back-port inputType/outputType support
+* [ ] port inputType/outputType support
 * [ ] settle features:
     * [ ] uid only at entity or all reducers?
     * [ ] name only entity or all?
