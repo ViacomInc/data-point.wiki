@@ -1,5 +1,3 @@
-# Updating and publishing Data-Point
-
 ## PREREQUISITES
 
 To update and subsequently publish data-point a few things are required: 
